@@ -1,0 +1,38 @@
+[project]
+name = "name-that-llm"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Richard Liu", email = "richard.yliu@berkeley.edu" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "kaggle>=2.2.5",
+    "lightgbm>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "peft>=0.22.0",
+    "protobuf>=7.36.2",
+    "pyarrow>=26.0.1",
+    "rich>=15.0.0",
+    "safetensors>=0.8.0",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "seaborn>=0.13.2",
+    "sentence-transformers>=6.3.0",
+    "sentencepiece>=0.2.3",
+    "six>=1.17.0",
+    "tabulate>=0.10.0",
+    "torch>=2.15.0",
+    "tqdm>=4.70.1",
+    "transformers>=5.27.0",
+]
+
+[project.scripts]
+name-that-llm = "name_that_llm:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
